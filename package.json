@@ -16,7 +16,7 @@
     "cz": "cz"
   },
   "dependencies": {
-    "@googleapis/calendar": "^20.0.1",
+    "@googleapis/calendar": "^20.2.0",
     "@supabase/ssr": "^0.12.7",
     "@supabase/supabase-js": "^2.117.2",
     "@turf/distance": "^7.4.0",
